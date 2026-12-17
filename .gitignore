@@ -1,0 +1,7 @@
+stock
+main
+*.exe
+*.o
+*.dSYM/
+.DS_Store
+.vscode/
